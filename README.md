@@ -14,4 +14,5 @@ new_york_city.csv (used locally, excluded from this repo via .gitignore)
 
 ### Credits
 Udacity Project: Post Your Work on GitHub
+
 Original repo: [udacity/pdsnd_github](https://github.com/udacity/pdsnd_github)
