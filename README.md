@@ -1,17 +1,17 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
 
 ### Date created
-Include the date you created this project and README file.
+8/2/2026
 
 ### Project Title
-Replace the Project Title
+Bikeshare Data Analysis
 
 ### Description
-Describe what your project is about and what it does
-
+Explores U.S. bikeshare data for New York City; lets users filter by month and day and view stats on trip times, stations, trip duration, and user demographics.
 ### Files used
-Include the files used
+bikeshare.py
+
+new_york_city.csv (used locally, excluded from this repo via .gitignore)
 
 ### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
-
+Udacity Project: Post Your Work on GitHub
+Original repo: [udacity/pdsnd_github](https://github.com/udacity/pdsnd_github)
